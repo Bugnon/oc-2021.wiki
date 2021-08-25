@@ -1,4 +1,4 @@
-# pwd - print working directory
+# print working directory
 
 La commande `pwd` affiche la **position actuelle** dans l'arborescence des fichiers.
 
